@@ -1,4 +1,4 @@
-package com.homecodesignmobileapp
+package com.homecoapp
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

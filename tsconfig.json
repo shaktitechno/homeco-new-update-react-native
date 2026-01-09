@@ -2,6 +2,36 @@
   "extends": "@react-native/typescript-config",
   "compilerOptions": {
     "types": ["jest"],
+       "baseUrl": ".",
+        "paths": {
+      "*": [
+        "src/*"
+      ],
+      "@assets": [
+        "./src/assets/"
+      ],
+      "@components": [
+        "./src/components"
+      ],
+      "@constent": [
+        "./src/hooks/"
+      ],
+      "@screens": [
+        "./src/screens/"
+      ],
+      "@context": [
+        "./src/context/"
+      ],
+      "@types": [
+        "./src/types/"
+      ],
+      "@utils": [
+        "./src/utils/"
+      ],
+      "@httpApi": [
+        "./src/httpApi/"
+      ],
+    },
   },
   "include": ["**/*.ts", "**/*.tsx"],
   "exclude": ["**/node_modules", "**/Pods"]

@@ -1,4 +1,4 @@
-package com.homecodesignmobileapp
+package com.homecoapp
 
 import android.app.Application
 import com.facebook.react.PackageList
